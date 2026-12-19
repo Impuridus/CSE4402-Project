@@ -1,0 +1,119 @@
+tcp:
+	582 packets sent
+		540 data packets (34889 bytes)
+		0 data packets (0 bytes) retransmitted
+		0 data packets unnecessarily retransmitted
+		0 resends initiated by MTU discovery
+		31 ack-only packets (5 delayed)
+		0 URG only packets
+		0 window probe packets
+		0 window update packets
+		11 control packets
+	510 packets received
+		403 acks (for 34900 bytes)
+		0 duplicate acks
+		0 UDP tunneled pkts
+		0 UDP tunneled pkt cnt with errors
+		0 acks for data not yet sent
+		0 acks for data never been sent (ghost acks)
+		0 acks for data being too old
+		120 packets (10224 bytes) received in-sequence
+		0 completely duplicate packets (0 bytes)
+		0 old duplicate packets
+		0 packets with some dup. data (0 bytes duped)
+		0 out-of-order packets (0 bytes)
+		0 packets (0 bytes) of data after window
+		0 window probes
+		0 window update packets
+		0 packets received with dsack
+		0 dsack bytes received (no TLP involved)
+		0 dsack bytes received (TLP responsible)
+		0 packets received after close
+		0 discarded for bad checksums
+		0 discarded for bad header offset fields
+		0 discarded because packet too short
+		0 discarded due to full reassembly queue
+	0 connection requests
+	13 connection accepts
+	0 bad connection attempts
+	0 listen queue overflows
+	0 ignored RSTs in the windows
+	13 connections established (including accepts)
+		0 times used RTT from hostcache
+		0 times used RTT variance from hostcache
+		0 times used slow-start threshold from hostcache
+	11 connections closed (including 0 drops)
+		0 connections updated cached RTT on close
+		0 connections updated cached RTT variance on close
+		0 connections updated cached ssthresh on close
+	0 embryonic connections dropped
+	400 segments updated rtt (of 364 attempts)
+	0 retransmit timeouts
+		0 connections dropped by rexmit timeout
+	0 persist timeouts
+		0 connections dropped by persist timeout
+	0 Connections (fin_wait_2) dropped because of timeout
+	0 keepalive timeouts
+		0 keepalive probes sent
+		0 connections dropped by keepalive
+	0 connections dropped due to exceeding progress time
+	355 correct ACK header predictions
+	96 correct data packet header predictions
+	13 syncache entries added
+		0 retransmitted
+		0 dupsyn
+		0 dropped
+		13 completed
+		0 bucket overflow
+		0 cache overflow
+		0 reset
+		0 stale
+		0 aborted
+		0 badack
+		0 unreach
+		0 zone failures
+	13 cookies sent
+	0 cookies received
+	0 hostcache entries added
+		0 bucket overflow
+	0 SACK recovery episodes
+	0 segment rexmits in SACK recovery episodes
+	0 byte rexmits in SACK recovery episodes
+	0 SACK options (SACK blocks) received
+	0 SACK options (SACK blocks) sent
+	0 SACK retransmissions lost
+	0 SACK scoreboard overflow
+	0 packets received with ECN CE bit set
+	0 packets received with ECN ECT(0) bit set
+	0 packets received with ECN ECT(1) bit set
+	0 packets sent with ECN ECT(0) bit set
+	0 packets sent with ECN ECT(1) bit set
+	0 successful ECN handshakes
+	0 times ECN reduced the congestion window
+	0 ACE SYN packets with Non-ECT
+	0 ACE SYN packets with ECT0
+	0 ACE SYN packets with ECT1
+	0 ACE SYN packets with CE
+	0 packets with matching signature received
+	0 packets with bad signature received
+	0 times failed to make signature due to no SA
+	0 times unexpected signature received
+	0 times no signature provided by segment
+	0 Path MTU discovery black hole detection activations
+	0 Path MTU discovery black hole detection min MSS activations
+	0 Path MTU discovery black hole detection failures
+	0 times connection in TIME-WAIT responded with ACK
+	0 times connection in TIME-WAIT was actively recycled
+	0 times connection in TIME-WAIT responded with RST
+TCP connection count by state:
+	0 connections in CLOSED state
+	3 connections in LISTEN state
+	0 connections in SYN_SENT state
+	0 connections in SYN_RCVD state
+	2 connections in ESTABLISHED state
+	0 connections in CLOSE_WAIT state
+	0 connections in FIN_WAIT_1 state
+	0 connections in CLOSING state
+	0 connections in LAST_ACK state
+	0 connections in FIN_WAIT_2 state
+	0 connections in TIME_WAIT state

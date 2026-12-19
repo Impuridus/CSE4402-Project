@@ -1,0 +1,23 @@
+Ubuntu:
+SYN cookies supported and enabled by default.
+Forced cookie test: 1 sent, 1 received, 0 failed.
+
+Red Hat:
+SYN cookies supported and enabled by default.
+Forced cookie test: 1 sent, 1 received, 0 failed.
+
+FreeBSD:
+SYN cache and SYN cookies enabled.
+Forced cookie test: counters increased by
+1 cookie sent and 1 cookie received.
+
+Windows Server:
+Normal TCP connections successful.
+SYN cookie behavior not experimentally verified.
+
+All modified SYN cookie settings were restored.
+
+Limitation:
+Forced cookie tests verify cookie functionality,
+but do not demonstrate automatic activation or
+queue eviction under full pending queue conditions.

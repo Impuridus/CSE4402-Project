@@ -1,0 +1,5 @@
+Operating System,Attempts,Successful,Success Rate (%),Average (ms),Median (ms),Minimum (ms),Maximum (ms)
+Ubuntu,5,5,100.0,31.8034,7.847,5.52,122.511
+Red Hat,5,5,100.0,5.908199999999999,4.348,3.877,10.469
+Windows,5,5,100.0,13.809800000000001,11.16,9.081,24.435
+FreeBSD,5,5,100.0,3.5176000000000003,4.025,1.438,5.505

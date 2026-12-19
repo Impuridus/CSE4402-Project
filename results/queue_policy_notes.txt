@@ -1,0 +1,76 @@
+Ubuntu and Red Hat:
+
+Observed configuration:
+tcp_max_syn_backlog = 256
+somaxconn = 4096
+tcp_syncookies = 1
+
+Expected behavior:
+SYN cookie fallback when the SYN queue overflows,
+based on Linux kernel documentation.
+
+Experimental evidence:
+Forced SYN cookie tests were successful on both systems.
+
+Limitation:
+Automatic fallback under queue saturation and specific
+queue eviction policies were not experimentally verified.
+
+FreeBSD:
+
+Observed configuration:
+Hash size = 512
+Bucket limit = 30
+Total cache limit = 15360
+SYN cookies = 1
+
+Expected behavior:
+Uses a SYN cache and SYN cookies.
+Published FreeBSD source code indicates drop-head
+behavior within a full cache bucket.
+
+Experimental evidence:
+All five normal connections succeeded.
+Forced SYN cookie testing succeeded.
+
+Limitation:
+Cache eviction under saturation was not observed.
+The exact installed 14.4 kernel implementation was
+not independently verified against the source code.
+
+Windows Server 2025:
+
+Monitoring method:
+PowerShell Get-NetTCPConnection and netstat.
+
+Experimental evidence:
+Successful connections: 5/5
+Success rate: 100%
+Average response time: 13.81 ms
+Maximum observed pending connections: 0
+Failed connection attempts: 0
+
+Limitation:
+The exact pending queue eviction policy and
+SYN cookie behavior could not be determined
+from the collected experimental data.
+
+References:
+
+[1] Linux Kernel Documentation - IP Sysctl
+https://docs.kernel.org/networking/ip-sysctl.html
+
+[2] Red Hat - SYN Cookie Documentation
+https://access.redhat.com/solutions/30453
+
+[3] FreeBSD - SYN Cache Documentation
+https://man.freebsd.org/cgi/man.cgi?query=syncache
+
+[4] FreeBSD - TCP SYN Cache Source Code
+https://cgit.freebsd.org/src/tree/sys/netinet/tcp_syncache.c?id=11cdd0c0c278d7eadbab2ffebc00471092f152bc
+
+[5] Microsoft - Get-NetTCPConnection
+https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-nettcpconnection?view=windowsserver2025-ps
+
+[6] Microsoft - Netstat
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat
